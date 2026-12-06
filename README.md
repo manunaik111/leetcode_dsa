@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/manunaik111/leetcode_dsa/tree/master/0215-kth-largest-element-in-an-array) |
 | [0283-move-zeroes](https://github.com/manunaik111/leetcode_dsa/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/manunaik111/leetcode_dsa/tree/master/0349-intersection-of-two-arrays) |
+| [0643-maximum-average-subarray-i](https://github.com/manunaik111/leetcode_dsa/tree/master/0643-maximum-average-subarray-i) |
 | [0739-daily-temperatures](https://github.com/manunaik111/leetcode_dsa/tree/master/0739-daily-temperatures) |
 ## Two Pointers
 |  |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/manunaik111/leetcode_dsa/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0643-maximum-average-subarray-i](https://github.com/manunaik111/leetcode_dsa/tree/master/0643-maximum-average-subarray-i) |
 ## Greedy
 |  |
 | ------- |
