@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/manunaik111/leetcode_dsa/tree/master/0215-kth-largest-element-in-an-array) |
 | [0283-move-zeroes](https://github.com/manunaik111/leetcode_dsa/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/manunaik111/leetcode_dsa/tree/master/0349-intersection-of-two-arrays) |
+| [0560-subarray-sum-equals-k](https://github.com/manunaik111/leetcode_dsa/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/manunaik111/leetcode_dsa/tree/master/0643-maximum-average-subarray-i) |
 | [0739-daily-temperatures](https://github.com/manunaik111/leetcode_dsa/tree/master/0739-daily-temperatures) |
 | [1004-max-consecutive-ones-iii](https://github.com/manunaik111/leetcode_dsa/tree/master/1004-max-consecutive-ones-iii) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/manunaik111/leetcode_dsa/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/manunaik111/leetcode_dsa/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/manunaik111/leetcode_dsa/tree/master/0387-first-unique-character-in-a-string) |
+| [0560-subarray-sum-equals-k](https://github.com/manunaik111/leetcode_dsa/tree/master/0560-subarray-sum-equals-k) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -239,5 +241,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/manunaik111/leetcode_dsa/tree/master/0560-subarray-sum-equals-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/manunaik111/leetcode_dsa/tree/master/1004-max-consecutive-ones-iii) |
 <!---LeetCode Topics End-->
